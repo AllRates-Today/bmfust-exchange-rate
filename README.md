@@ -32,39 +32,39 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-10-01 by German Federal Ministry of Finance (VAT conversion rates) — 29 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-11-01 by German Federal Ministry of Finance (VAT conversion rates) — 29 rates. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | AUD | monthly | 1.6032 |
-| EUR | BRL | monthly | 5.743 |
-| EUR | CAD | monthly | 1.5839 |
-| EUR | CHF | monthly | 0.9282 |
-| EUR | CNY | monthly | 7.4883 |
-| EUR | CZK | monthly | 24.367 |
+| EUR | AUD | monthly | 1.631 |
+| EUR | BRL | monthly | 6.2678 |
+| EUR | CAD | monthly | 1.5703 |
+| EUR | CHF | monthly | 0.9195 |
+| EUR | CNY | monthly | 7.3759 |
+| EUR | CZK | monthly | 24.392 |
 | EUR | DKK | monthly | 7.4746 |
-| EUR | GBP | monthly | 0.84282 |
-| EUR | HKD | monthly | 8.7895 |
-| EUR | HUF | monthly | 365.77 |
-| EUR | IDR | monthly | 20164.79 |
-| EUR | ILS | monthly | 3.4576 |
-| EUR | INR | monthly | 107.0116 |
-| EUR | ISK | monthly | 136.46 |
-| EUR | JPY | monthly | 176.91 |
-| EUR | KRW | monthly | 1497.12 |
-| EUR | MXN | monthly | 20.6419 |
-| EUR | MYR | monthly | 4.5727 |
-| EUR | NOK | monthly | 10.5914 |
-| EUR | NZD | monthly | 1.9877 |
-| EUR | PHP | monthly | 70.769 |
-| EUR | PLN | monthly | 4.3813 |
-| EUR | RON | monthly | 5.3392 |
-| EUR | SEK | monthly | 11.153 |
-| EUR | SGD | monthly | 1.4338 |
-| EUR | THB | monthly | 37.692 |
-| EUR | TRY | monthly | 55.417 |
-| EUR | USD | monthly | 1.1202 |
-| EUR | ZAR | monthly | 18.5546 |
+| EUR | GBP | monthly | 0.83532 |
+| EUR | HKD | monthly | 8.6763 |
+| EUR | HUF | monthly | 367.06 |
+| EUR | IDR | monthly | 20158.22 |
+| EUR | ILS | monthly | 3.5888 |
+| EUR | INR | monthly | 103.5407 |
+| EUR | ISK | monthly | 136.9 |
+| EUR | JPY | monthly | 175.91 |
+| EUR | KRW | monthly | 1482.74 |
+| EUR | MXN | monthly | 20.9147 |
+| EUR | MYR | monthly | 4.5265 |
+| EUR | NOK | monthly | 10.5918 |
+| EUR | NZD | monthly | 1.9983 |
+| EUR | PHP | monthly | 70.311 |
+| EUR | PLN | monthly | 4.4253 |
+| EUR | RON | monthly | 5.3449 |
+| EUR | SEK | monthly | 11.1017 |
+| EUR | SGD | monthly | 1.4225 |
+| EUR | THB | monthly | 37.405 |
+| EUR | TRY | monthly | 55.7288 |
+| EUR | USD | monthly | 1.1064 |
+| EUR | ZAR | monthly | 18.788 |
 
 </details>
 
