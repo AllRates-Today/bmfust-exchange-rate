@@ -1,6 +1,6 @@
 {
   "name": "bmfust-exchange-rate",
-  "version": "1.3.33",
+  "version": "1.3.34",
   "description": "Official German Federal Ministry of Finance (VAT conversion rates) (Germany) monthly exchange rates — 30 currencies vs EUR, history since 2010. Zero-dependency Node.js/TypeScript client.",
   "keywords": [
     "bmfust",
